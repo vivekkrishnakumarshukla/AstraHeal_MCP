@@ -1,0 +1,108 @@
+{
+  "ok": true,
+  "stage": "ai_heavy_lifting_plan_created",
+  "generated_at": "2026-07-01T09:18:14",
+  "framework_path": "/mnt/data/fake_heavy_fw",
+  "base_url": "https://example.com",
+  "execution_target_mode": "central_only",
+  "worker_workspace_mode": "central_shared_workspace",
+  "central_shared_framework_path": "",
+  "dom_crawl_mode": "worker_mcp_when_aut_access_requires_worker",
+  "mcp_evidence_mode": "collect_on_execution_worker_send_to_central",
+  "ai_patch_location": "central_only",
+  "workers": [
+    {
+      "agent_id": "__MASTER_VM__",
+      "agent_name": "Central-VM-Worker",
+      "ip_address": "127.0.0.1",
+      "role": "central_control_plane_and_worker",
+      "ai_heavy_lifting_role": "Full local execution + optional MCP evidence + central RCA/fix"
+    }
+  ],
+  "provider_roles": {
+    "primary_code_heavy_lifting": "codex",
+    "reasoning_provider": "openai",
+    "fallback_reasoning_provider": "deepseek",
+    "recommended_runtime_roles": {
+      "codex": [
+        "framework-aware code edits",
+        "new spec/page/pageObject creation",
+        "locator and method reuse refactor",
+        "self-healing patch application with backup and rollback"
+      ],
+      "openai": [
+        "RCA reasoning",
+        "generation planning",
+        "test design critique",
+        "fallback proposal when Codex is unavailable"
+      ],
+      "deepseek": [
+        "trial/alternate reasoning provider",
+        "RCA summarization",
+        "candidate fix proposal when budget or routing requires it"
+      ],
+      "ollama": [
+        "local/offline fallback for non-sensitive summarization",
+        "deterministic helper prompt expansion where local GPU/CPU is available"
+      ],
+      "playwright_mcp": [
+        "browser evidence collection",
+        "DOM/accessibility snapshot style element diagnosis",
+        "actionability checks on the same VM where AUT is reachable"
+      ]
+    },
+    "important_rule": "Only the central source-of-truth workspace should be patched. Worker VMs should collect browser/MCP evidence and execute tests, not permanently change framework source."
+  },
+  "phase_plan": [
+    {
+      "phase": "framework_understanding",
+      "runs_on": "central_vm",
+      "engine": "RAG + deterministic framework scanner + Codex optional review",
+      "output": "framework architecture, dependency graph, locator/method inventory, reusable component map",
+      "reason": "Framework source of truth is centralized; this avoids each worker learning different copies."
+    },
+    {
+      "phase": "aut_understanding_and_webscraping",
+      "runs_on": "central_vm_first_then_worker_if_aut_only_reachable_there",
+      "engine": "Playwright crawl + page-source analyzer + optional Playwright MCP evidence",
+      "output": "route map, page object candidates, business flow hints, DOM/accessibility evidence",
+      "dom_crawl_mode": "worker_mcp_when_aut_access_requires_worker"
+    },
+    {
+      "phase": "new_test_generation",
+      "runs_on": "central_vm",
+      "engine": "Codex CLI primary + RAG context + reuse-law planner",
+      "output": "spec.ts plus page methods/pageObjects/fixtures/testData updated only where required",
+      "reuse_law": "spec.ts must call page methods; page methods must call existing locators/methods where available; new locators/methods are added to the most suitable existing files."
+    },
+    {
+      "phase": "distributed_execution",
+      "runs_on": "central_only",
+      "engine": "central queue + central worker and/or remote worker agents",
+      "workspace_source": "central_shared_framework_path",
+      "central_shared_framework_path": "",
+      "output": "per-worker artifacts returned to central report/history"
+    },
+    {
+      "phase": "parallel_rca",
+      "runs_on": "central_vm",
+      "engine": "RAG + failure logs + worker MCP/DOM artifacts + provider reasoning",
+      "output": "RCA events begin as soon as a test becomes a stable failure on any worker"
+    },
+    {
+      "phase": "self_healing_and_fix_apply",
+      "runs_on": "central_vm_source_of_truth",
+      "engine": "Codex CLI default patcher with backup, approval policy and rollback",
+      "output": "changed file list, backup folder, rollback metadata, final rerun queue",
+      "guardrail": "Patch only central framework source, never node_modules/reports/generated artifacts, and never hide failures using skip/only/fixme."
+    }
+  ],
+  "message": "Heavy lifting is balanced by keeping framework understanding, code generation, RCA, self-healing and source patching on the Central VM, while worker VMs perform browser execution and MCP/DOM evidence collection from the environment where AUT is reachable.",
+  "best_practice": [
+    "Use Codex CLI as the primary code heavy-lifting provider on Central VM.",
+    "Use OpenAI/DeepSeek as optional reasoning/fallback providers, not as uncontrolled file patchers.",
+    "Run Playwright/MCP evidence capture on the same VM/worker where the AUT can be opened.",
+    "Patch only the central source-of-truth framework; workers should not permanently modify the framework.",
+    "Store all RCA/self-healing/history reports in the central framework .aiqa-history folder and central AI cache."
+  ]
+}

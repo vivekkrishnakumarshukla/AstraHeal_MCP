@@ -1,0 +1,8 @@
+{
+  "message": "Endpoint test",
+  "framework_path": "/tmp/fw_external_endpoint_kje70rqa",
+  "plan": {
+    "total_tests": 0
+  },
+  "shard_results": []
+}

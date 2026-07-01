@@ -1,0 +1,58 @@
+{
+  "ok": true,
+  "approval_required": true,
+  "request_id": "RTA-20260629-130008",
+  "stage": "runtime_patch_approval_request",
+  "framework_path": "/mnt/data/fake_policy_fw",
+  "provider": "deterministic",
+  "policy_mode": "approved_with_backup",
+  "failed_specs": [],
+  "failed_count": 0,
+  "allowed_files": [
+    "src/pages/LoginPage.ts",
+    "tests/specs/a.spec.ts"
+  ],
+  "allowed_files_count": 2,
+  "human_approved_files": [],
+  "workspace_scope_enabled": true,
+  "risks": [
+    "Automatic patching needs Codex/Ollama. Rule-based mode can propose a plan but cannot modify files."
+  ],
+  "questions": [
+    "Do you approve AI to apply a minimal fix in the listed safe files/folders?",
+    "Should the fix follow POM/reusability rules first instead of editing the spec directly?",
+    "Are there any files/folders that AI is explicitly allowed to modify for this fix?",
+    "Is this actually an environment/test-data/AUT behavior issue rather than a framework code issue?"
+  ],
+  "best_practices": [
+    "Prefer pageObjects/locator files first, then page methods, then helpers/fixtures/test data, and spec only when unavoidable.",
+    "Do not hide failures using test.skip/test.fixme/test.only.",
+    "Keep the patch small, run failed-only validation, and rollback if validation fails.",
+    "Save human guidance to project memory so future RCA/self-healing can reuse it."
+  ],
+  "recommended_decision": "approve_with_backup_and_validate",
+  "deterministic_fix_plan": {
+    "ok": true,
+    "provider": "deterministic",
+    "auto_patch_available": false,
+    "primary_failure_kind": "unknown_or_insufficient_evidence",
+    "failed_specs": [],
+    "allowed_files": [
+      "src/pages/LoginPage.ts",
+      "tests/specs/a.spec.ts"
+    ],
+    "plan": [
+      "Review execution-console.log and Playwright HTML report for the exact failing step.",
+      "Use MCP locator RCA to extract failed locator/action candidates.",
+      "Patch only files listed in the allowed file scope after evidence is available."
+    ],
+    "message": "Safe fix plan generated. Codex/Ollama is needed to auto-apply the patch; otherwise apply this plan manually and then click Run failed tests again.",
+    "evidence_summary": {
+      "signals": [],
+      "mcp_locator_candidates": [],
+      "mcp_text_candidates": [],
+      "failure_excerpt": "[]"
+    }
+  },
+  "message": "Runtime approval is ready. Review risks/files, then approve, deny, or provide guidance in the popup."
+}

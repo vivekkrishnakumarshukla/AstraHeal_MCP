@@ -1,0 +1,24 @@
+{
+  "ok": false,
+  "stage": "node_hub_distributed_execution_plan_created",
+  "generated_at": "2026-06-30T18:56:42",
+  "framework_path": "/mnt/data/fake_central_worker_modes_fw",
+  "total_tests": 4,
+  "browsers": [
+    "chromium",
+    "firefox",
+    "webkit",
+    "msedge",
+    "chrome"
+  ],
+  "execution_target_mode": "workers_only",
+  "agent_mode": "vm_worker_agents_only",
+  "worker_workspace_mode": "central_shared_workspace",
+  "central_shared_framework_path": "",
+  "centralize_reports_and_ai_memory": true,
+  "source_of_truth": "central_vm_framework_and_ai_memory",
+  "online_agents": [],
+  "available_execution_workers": [],
+  "shards": [],
+  "message": "No execution workers resolved for mode workers_only. Start worker agents or choose Central VM only / Central VM + workers."
+}

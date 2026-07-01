@@ -1,0 +1,46 @@
+GUI-FIRST START
+===============
+
+Run only one file before using the project GUI.
+
+Windows:
+  START_AI_QA_GUI_WINDOWS.cmd
+
+Mac:
+  chmod +x START_AI_QA_GUI_MAC.sh
+  ./START_AI_QA_GUI_MAC.sh
+
+Linux:
+  chmod +x START_AI_QA_GUI_LINUX.sh
+  ./START_AI_QA_GUI_LINUX.sh
+
+Cross-platform:
+  python RUN_GUI_FIRST.py
+
+Then open:
+  http://127.0.0.1:8080
+
+After the GUI opens, use GUI buttons for:
+  - Docker stack start/stop/status/logs
+  - Codex CLI login/readiness
+  - Ollama model readiness
+  - Existing Playwright framework execution
+  - Full SRS/Jira/PDF testcase generation flow
+  - RCA and self-healing
+  - Failed-only rerun
+  - Reports and selector health
+
+Do not run separate Docker/Codex/test commands during normal use. The GUI is the control plane.
+
+CLIENT VDI / HORIZON USERS
+--------------------------
+Use START_AI_QA_GUI_VDI_WINDOWS.cmd on client-hosted Windows VDI/Horizon VMs.
+After the GUI opens at http://127.0.0.1:8080, run the VDI / Horizon Readiness tab first.
+Read docs/VDI_HORIZON_VM_ENTERPRISE_RUNBOOK.md and docs/GUI_TAB_BUTTON_INPUT_REFERENCE.md.
+
+LOCAL + VM/VDI MODE NOTE
+------------------------
+This build supports both local machine and VM/VDI deployment.
+For local PC: run START_AI_QA_GUI_LOCAL_WINDOWS.cmd and select Runtime Mode = Local PC in the GUI.
+For central VM: run START_AI_QA_GUI_VM_CONTROL_PLANE_WINDOWS.cmd and select Runtime Mode = VM Control Plane or Hybrid.
+Read docs/LOCAL_AND_VM_VDI_RUNTIME_MODE_GUIDE.md for the exact steps.

@@ -1,0 +1,43 @@
+{
+  "ok": false,
+  "stage": "mcp_preflight_build_failed",
+  "framework_path": "/mnt/data/fake_mcp_fw",
+  "checks": {
+    "framework_path": {
+      "ok": true,
+      "message": "Framework path exists."
+    },
+    "package_json": {
+      "ok": true,
+      "message": "package.json found and parsed."
+    },
+    "npm": {
+      "ok": true,
+      "message": "npm found."
+    },
+    "npx": {
+      "ok": true,
+      "message": "npx found."
+    },
+    "npm_run_build": {
+      "ok": false,
+      "message": "npm run build failed with unparsed TypeScript/build error(s).",
+      "command": "npm run build",
+      "returncode": 2,
+      "stdout_tail": "\n> build\n> tsc --noEmit\n\npages/bad.ts(1,7): error TS2322: Type 'string' is not assignable to type 'number'.\n",
+      "stderr_tail": ""
+    }
+  },
+  "typescript_errors": [],
+  "next_actions": [
+    "Fix with Codex: AI will patch only the listed TypeScript/build errors and create backup/history.",
+    "Continue MCP without build: use only if you need exploratory browser evidence and accept that framework readiness is not clean.",
+    "Cancel: no MCP preparation and no file changes."
+  ],
+  "scripts": {
+    "build": "tsc --noEmit"
+  },
+  "action_required": true,
+  "message": "MCP assist cannot start cleanly because npm run build failed with build error(s).",
+  "recommended_user_message": "Framework TypeScript build failed. Choose Fix with Codex to apply a focused build-fix patch, Continue MCP without build only for exploratory evidence, or Cancel and fix manually."
+}

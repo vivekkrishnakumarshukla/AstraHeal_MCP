@@ -1,0 +1,224 @@
+{
+  "ok": true,
+  "mode": "no_docker_host_runtime",
+  "hostname": "a74641be46ea",
+  "os": "Linux-4.4.0-x86_64-with-glibc2.41",
+  "python_version": "3.13.5",
+  "repo_root": "/mnt/data/learn_build_work",
+  "dirs": {
+    "host_runtime_dir": "/mnt/data/learn_build_work/.qa-cache/host-runtime",
+    "reports_dir": "/mnt/data/learn_build_work/generated-playwright/reports",
+    "cache_dir": "/mnt/data/learn_build_work/.qa-cache",
+    "rag_dir": "/mnt/data/learn_build_work/.qa-cache/rag",
+    "jobs_dir": "/mnt/data/learn_build_work/.qa-cache/jobs",
+    "artifacts_dir": "/mnt/data/learn_build_work/.qa-cache/artifacts"
+  },
+  "tools": {
+    "python": {
+      "available": true,
+      "ok": true,
+      "returncode": 0,
+      "cmd": "python --version",
+      "stdout": "Python 3.13.5\n",
+      "stderr": "",
+      "attempts": [
+        {
+          "available": true,
+          "ok": true,
+          "returncode": 0,
+          "cmd": "python --version",
+          "stdout": "Python 3.13.5\n",
+          "stderr": ""
+        }
+      ],
+      "purpose": "GUI backend, RCA, RAG, self-healing orchestration"
+    },
+    "git": {
+      "available": true,
+      "ok": true,
+      "returncode": 0,
+      "cmd": "git --version",
+      "stdout": "git version 2.47.3\n",
+      "stderr": "",
+      "attempts": [
+        {
+          "available": true,
+          "ok": true,
+          "returncode": 0,
+          "cmd": "git --version",
+          "stdout": "git version 2.47.3\n",
+          "stderr": ""
+        }
+      ],
+      "purpose": "clone/pull/push frameworks and create branches"
+    },
+    "node": {
+      "available": true,
+      "ok": true,
+      "returncode": 0,
+      "cmd": "node --version",
+      "stdout": "v22.16.0\n",
+      "stderr": "",
+      "attempts": [
+        {
+          "available": true,
+          "ok": true,
+          "returncode": 0,
+          "cmd": "node --version",
+          "stdout": "v22.16.0\n",
+          "stderr": ""
+        }
+      ],
+      "purpose": "Playwright Web/API TypeScript execution"
+    },
+    "npm": {
+      "available": true,
+      "ok": true,
+      "returncode": 0,
+      "cmd": "npm --version",
+      "stdout": "10.9.2\n",
+      "stderr": "",
+      "attempts": [
+        {
+          "available": true,
+          "ok": true,
+          "returncode": 0,
+          "cmd": "npm --version",
+          "stdout": "10.9.2\n",
+          "stderr": ""
+        }
+      ],
+      "purpose": "install Node/Playwright dependencies"
+    },
+    "npx": {
+      "available": true,
+      "ok": true,
+      "returncode": 0,
+      "cmd": "npx --version",
+      "stdout": "10.9.2\n",
+      "stderr": "",
+      "attempts": [
+        {
+          "available": true,
+          "ok": true,
+          "returncode": 0,
+          "cmd": "npx --version",
+          "stdout": "10.9.2\n",
+          "stderr": ""
+        }
+      ],
+      "purpose": "run Playwright commands without global installs"
+    },
+    "playwright": {
+      "available": true,
+      "ok": true,
+      "returncode": 0,
+      "cmd": "npx playwright --version",
+      "stdout": "Version 1.61.1\n",
+      "stderr": "npm warn exec The following package was not found and will be installed: playwright@1.61.1\n",
+      "attempts": [
+        {
+          "available": true,
+          "ok": true,
+          "returncode": 0,
+          "cmd": "npx playwright --version",
+          "stdout": "Version 1.61.1\n",
+          "stderr": "npm warn exec The following package was not found and will be installed: playwright@1.61.1\n"
+        }
+      ],
+      "purpose": "Web/API browser automation runtime"
+    },
+    "java": {
+      "available": true,
+      "ok": true,
+      "returncode": 0,
+      "cmd": "java -version",
+      "stdout": "",
+      "stderr": "openjdk version \"21.0.10\" 2026-01-20\nOpenJDK Runtime Environment (build 21.0.10+7-Debian-1deb13u1)\nOpenJDK 64-Bit Server VM (build 21.0.10+7-Debian-1deb13u1, mixed mode, sharing)\n",
+      "attempts": [
+        {
+          "available": true,
+          "ok": true,
+          "returncode": 0,
+          "cmd": "java -version",
+          "stdout": "",
+          "stderr": "openjdk version \"21.0.10\" 2026-01-20\nOpenJDK Runtime Environment (build 21.0.10+7-Debian-1deb13u1)\nOpenJDK 64-Bit Server VM (build 21.0.10+7-Debian-1deb13u1, mixed mode, sharing)\n"
+        }
+      ],
+      "purpose": "Rest Assured Java runtime"
+    },
+    "maven": {
+      "available": false,
+      "ok": false,
+      "cmd": "mvn -version",
+      "message": "mvn not found in PATH",
+      "stdout": "",
+      "stderr": "",
+      "attempts": [
+        {
+          "available": false,
+          "ok": false,
+          "cmd": "mvn -version",
+          "message": "mvn not found in PATH",
+          "stdout": "",
+          "stderr": ""
+        }
+      ],
+      "purpose": "Rest Assured Java build/test runner"
+    },
+    "codex": {
+      "available": false,
+      "ok": false,
+      "cmd": "codex --version",
+      "message": "codex not found in PATH",
+      "stdout": "",
+      "stderr": "",
+      "attempts": [
+        {
+          "available": false,
+          "ok": false,
+          "cmd": "codex --version",
+          "message": "codex not found in PATH",
+          "stdout": "",
+          "stderr": ""
+        }
+      ],
+      "purpose": "AI patching/RCA/self-healing through Codex CLI"
+    },
+    "ollama": {
+      "available": false,
+      "ok": false,
+      "cmd": "ollama --version",
+      "message": "ollama not found in PATH",
+      "stdout": "",
+      "stderr": "",
+      "attempts": [
+        {
+          "available": false,
+          "ok": false,
+          "cmd": "ollama --version",
+          "message": "ollama not found in PATH",
+          "stdout": "",
+          "stderr": ""
+        }
+      ],
+      "purpose": "optional local LLM fallback if Codex is unavailable"
+    }
+  },
+  "warnings": [
+    "Java/Maven are missing. Rest Assured Java execution needs JDK 17/21 and Maven 3.9+.",
+    "Codex CLI is not found. AI patching can be skipped, use Ollama/deterministic mode, or install Codex later."
+  ],
+  "blockers": [],
+  "host_services_ready": true,
+  "message": "No-Docker Host Runtime readiness completed. Missing feature-specific tools are warnings unless they block the selected workflow.",
+  "recommended_next_steps": [
+    "Run INSTALL_HOST_RUNTIME_WINDOWS.ps1 if tools are missing and client IT allows installation.",
+    "Run Start Host Services from GUI to initialize local cache, RAG, logs, reports, and job folders.",
+    "Run npm install + npx playwright install in Playwright frameworks before Web/API TS execution.",
+    "Run mvn test once in Rest Assured projects to warm the Maven cache.",
+    "Run codex login or codex login --device-auth if Codex patching is required."
+  ],
+  "report_json": "/mnt/data/learn_build_work/generated-playwright/reports/host-runtime/host-runtime-readiness.json",
+  "report_html": "/mnt/data/learn_build_work/generated-playwright/reports/host-runtime/host-runtime-readiness.html"
+}

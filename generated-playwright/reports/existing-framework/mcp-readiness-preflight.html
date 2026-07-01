@@ -1,0 +1,54 @@
+<!doctype html>
+<html><head><meta charset='utf-8'/><title>MCP Readiness Preflight</title>
+<style>
+body{font-family:Segoe UI,Arial,sans-serif;margin:24px;background:#f8fafc;color:#111827}.card{background:white;border:1px solid #dbe3ef;border-radius:14px;padding:18px;margin:14px 0;box-shadow:0 1px 3px #0001}table{border-collapse:collapse;width:100%}td,th{border:1px solid #dbe3ef;padding:8px;text-align:left;vertical-align:top}th{background:#e2e8f0}pre{white-space:pre-wrap;background:#0f172a;color:#d1fae5;border-radius:10px;padding:14px;overflow:auto;max-height:520px}.ok{background:#dcfce7;color:#166534;padding:4px 8px;border-radius:999px;font-weight:700}.bad{background:#fee2e2;color:#991b1b;padding:4px 8px;border-radius:999px;font-weight:700}.info{background:#dbeafe;color:#1e40af;padding:4px 8px;border-radius:999px;font-weight:700}.warn{background:#fef3c7;color:#92400e;padding:4px 8px;border-radius:999px;font-weight:700}
+</style></head><body>
+<h1>MCP Readiness Preflight</h1>
+<div class='card'><h2>Status: <span class='bad'>ACTION REQUIRED</span></h2><p>Framework TypeScript build failed. Choose Fix with Codex to apply a focused build-fix patch, Continue MCP without build only for exploratory evidence, or Cancel and fix manually.</p></div>
+<div class='card'><h2>Checks</h2><table><tr><th>Check</th><th>Status</th><th>Message</th></tr><tr><td>framework_path</td><td><span class='ok'>PASS</span></td><td>Framework path exists.</td></tr><tr><td>package_json</td><td><span class='ok'>PASS</span></td><td>package.json found and parsed.</td></tr><tr><td>npm</td><td><span class='ok'>PASS</span></td><td>npm found.</td></tr><tr><td>npx</td><td><span class='ok'>PASS</span></td><td>npx found.</td></tr><tr><td>npm_run_build</td><td><span class='bad'>FAIL</span></td><td>npm run build failed with unparsed TypeScript/build error(s).</td></tr></table></div>
+<div class='card'><h2>Parsed TypeScript Errors</h2><table><tr><th>File</th><th>Line</th><th>Code</th><th>Message</th></tr><tr><td colspan='4'>No TypeScript errors parsed.</td></tr></table></div>
+<div class='card'><h2>Next actions shown to user</h2><ul><li>Fix with Codex: AI will patch only the listed TypeScript/build errors and create backup/history.</li><li>Continue MCP without build: use only if you need exploratory browser evidence and accept that framework readiness is not clean.</li><li>Cancel: no MCP preparation and no file changes.</li></ul></div>
+<div class='card'><h2>Raw JSON</h2><pre>{
+  &quot;ok&quot;: false,
+  &quot;stage&quot;: &quot;mcp_preflight_build_failed&quot;,
+  &quot;framework_path&quot;: &quot;/mnt/data/fake_mcp_fw&quot;,
+  &quot;checks&quot;: {
+    &quot;framework_path&quot;: {
+      &quot;ok&quot;: true,
+      &quot;message&quot;: &quot;Framework path exists.&quot;
+    },
+    &quot;package_json&quot;: {
+      &quot;ok&quot;: true,
+      &quot;message&quot;: &quot;package.json found and parsed.&quot;
+    },
+    &quot;npm&quot;: {
+      &quot;ok&quot;: true,
+      &quot;message&quot;: &quot;npm found.&quot;
+    },
+    &quot;npx&quot;: {
+      &quot;ok&quot;: true,
+      &quot;message&quot;: &quot;npx found.&quot;
+    },
+    &quot;npm_run_build&quot;: {
+      &quot;ok&quot;: false,
+      &quot;message&quot;: &quot;npm run build failed with unparsed TypeScript/build error(s).&quot;,
+      &quot;command&quot;: &quot;npm run build&quot;,
+      &quot;returncode&quot;: 2,
+      &quot;stdout_tail&quot;: &quot;\n&gt; build\n&gt; tsc --noEmit\n\npages/bad.ts(1,7): error TS2322: Type &#x27;string&#x27; is not assignable to type &#x27;number&#x27;.\n&quot;,
+      &quot;stderr_tail&quot;: &quot;&quot;
+    }
+  },
+  &quot;typescript_errors&quot;: [],
+  &quot;next_actions&quot;: [
+    &quot;Fix with Codex: AI will patch only the listed TypeScript/build errors and create backup/history.&quot;,
+    &quot;Continue MCP without build: use only if you need exploratory browser evidence and accept that framework readiness is not clean.&quot;,
+    &quot;Cancel: no MCP preparation and no file changes.&quot;
+  ],
+  &quot;scripts&quot;: {
+    &quot;build&quot;: &quot;tsc --noEmit&quot;
+  },
+  &quot;action_required&quot;: true,
+  &quot;message&quot;: &quot;MCP assist cannot start cleanly because npm run build failed with build error(s).&quot;,
+  &quot;recommended_user_message&quot;: &quot;Framework TypeScript build failed. Choose Fix with Codex to apply a focused build-fix patch, Continue MCP without build only for exploratory evidence, or Cancel and fix manually.&quot;
+}</pre></div>
+</body></html>

@@ -1,0 +1,160 @@
+<!doctype html><html><head><meta charset='utf-8'><title>Agentic Framework Understanding</title>
+<style>body{font-family:Segoe UI,Arial,sans-serif;margin:24px;background:#07111f;color:#e5edf8}.card{background:#0f1b2d;border:1px solid #25415f;border-radius:16px;padding:16px;margin:14px 0;box-shadow:0 10px 30px rgba(0,0,0,.22)}pre{white-space:pre-wrap;background:#07111f;border:1px solid #223752;color:#dbeafe;border-radius:12px;padding:14px;overflow:auto}code{background:#17243a;padding:3px 7px;border-radius:7px}.pill{display:inline-block;background:#1d4ed8;color:white;border-radius:999px;padding:4px 10px;margin-right:6px}</style></head><body>
+<h1>Agentic Multi-Agent Framework Understanding</h1><p><span class='pill'>Architecture</span><span class='pill'>Code Semantics</span><span class='pill'>Locator Strategy</span><span class='pill'>AUT Flow</span><span class='pill'>Safe Patch Scope</span><span class='pill'>Memory</span></p><p>Framework: <code>/mnt/data/fake_framework_dist</code></p><section class='card'><h2>Agents</h2><pre>{
+  "architecture_agent": "folder/file role mapping and POM layer detection",
+  "code_semantics_agent": "classes/functions/test titles/page routes/import graph",
+  "locator_strategy_agent": "locator style, brittle selectors, anti-patterns",
+  "aut_flow_agent": "AUT routes, business keywords, auth/session/API hints",
+  "safe_patch_scope_agent": "spec dependency chains and allowed patch candidates",
+  "memory_agent": "writes reusable understanding into project memory"
+}</pre></section><section class='card'><h2>Inventory Summary</h2><pre>{
+  "total_files_scanned": 13,
+  "spec_count": 7,
+  "sample_specs": [
+    "tests/ai-generated/login_new.spec.ts",
+    "tests/specs/login/ALL_login_1.specs.ts",
+    "tests/specs/login/ALL_login_2.specs.ts",
+    "tests/specs/login/ALL_login_3.specs.ts",
+    "tests/specs/login/ALL_login_4.specs.ts",
+    "tests/specs/login/ALL_login_5.specs.ts",
+    "tests/specs/login/ALL_login_6.specs.ts"
+  ]
+}</pre></section><section class='card'><h2>Folder Role Map</h2><pre>[
+  {
+    "folder": ".",
+    "dominant_role": "code",
+    "file_count": 2,
+    "role_counts": {
+      "code": 2
+    },
+    "examples": [
+      "package.json",
+      "playwright.config.ts"
+    ]
+  },
+  {
+    "folder": ".aiqa-history",
+    "dominant_role": "code",
+    "file_count": 1,
+    "role_counts": {
+      "code": 1
+    },
+    "examples": [
+      ".aiqa-history/login_new-enterprise-generation-plan.json"
+    ]
+  },
+  {
+    "folder": ".qa-ai-generated",
+    "dominant_role": "code",
+    "file_count": 1,
+    "role_counts": {
+      "code": 1
+    },
+    "examples": [
+      ".qa-ai-generated/login_new-extension-plan.json"
+    ]
+  },
+  {
+    "folder": "pageObjects",
+    "dominant_role": "locator_object_layer",
+    "file_count": 1,
+    "role_counts": {
+      "locator_object_layer": 1
+    },
+    "examples": [
+      "pageObjects/HomePage.objects.ts"
+    ]
+  },
+  {
+    "folder": "pages",
+    "dominant_role": "page_method_layer",
+    "file_count": 1,
+    "role_counts": {
+      "page_method_layer": 1
+    },
+    "examples": [
+      "pages/HomePage.ts"
+    ]
+  },
+  {
+    "folder": "tests",
+    "dominant_role": "spec",
+    "file_count": 7,
+    "role_counts": {
+      "spec": 7
+    },
+    "examples": [
+      "tests/ai-generated/login_new.spec.ts",
+      "tests/specs/login/ALL_login_1.specs.ts",
+      "tests/specs/login/ALL_login_2.specs.ts",
+      "tests/specs/login/ALL_login_3.specs.ts",
+      "tests/specs/login/ALL_login_4.specs.ts",
+      "tests/specs/login/ALL_login_5.specs.ts",
+      "tests/specs/login/ALL_login_6.specs.ts"
+    ]
+  }
+]</pre></section><section class='card'><h2>Locator Strategy</h2><pre>{
+  "overall_counts": {
+    "getByRole": 1,
+    "getByTestId": 0,
+    "getByLabel": 0,
+    "getByText": 1,
+    "locator": 0,
+    "xpath": 0,
+    "css": 0
+  },
+  "stable_locator_ratio": 0.5,
+  "brittle_locator_ratio": 0.0,
+  "file_level_locator_map": [
+    {
+      "file": "pageObjects/HomePage.objects.ts",
+      "kind": "locator_object_layer",
+      "locator_counts": {
+        "getByRole": 1,
+        "getByTestId": 0,
+        "getByLabel": 0,
+        "getByText": 1,
+        "locator": 0,
+        "xpath": 0,
+        "css": 0
+      },
+      "anti_patterns": []
+    }
+  ],
+  "anti_pattern_files": [],
+  "recommendations": [
+    "Locator strategy looks acceptable from static scan. Runtime MCP evidence should still validate actual DOM/actionability on failures."
+  ]
+}</pre></section><section class='card'><h2>Aut Understanding</h2><pre>{
+  "base_url_from_gui": "",
+  "routes_seen_in_tests": [],
+  "external_urls_seen": [],
+  "business_domain_keyword_hints": {
+    "login": 5,
+    "dashboard": 5,
+    "policy": 2,
+    "search": 1
+  },
+  "auth_session_hints": {},
+  "api_backend_hints": {},
+  "note": "This is static AUT understanding from tests/config/docs. MCP/headed execution adds runtime page/accessibility evidence after failures."
+}</pre></section><section class='card'><h2>Architecture Recommendations</h2><pre>[
+  "Some imports could not be resolved. Configure tsconfig alias mapping or confirm framework root to improve safe patch scope.",
+  "Before any automatic fix, resolve failed spec dependency chain and patch only the related spec/page/pageObject/helper/testData files."
+]</pre></section><section class='card'><h2>Rca Self Healing Policy</h2><pre>{
+  "explain_failed_tests": "Use execution logs, failed inventory, dependency chain, RAG chunks, MCP evidence and framework memory to classify root cause.",
+  "check_failed_element_with_mcp": "Use runtime accessibility/DOM/actionability evidence for the failed locator/action; does not modify files.",
+  "safe_fix_order": [
+    "pageObjects/locator modules",
+    "page methods/BasePage/helpers",
+    "fixtures/testData if evidence proves data issue",
+    "spec file only when no reusable layer exists"
+  ],
+  "human_intervention_required_when": [
+    "safe patch scope is empty",
+    "failure is environment/auth/network/product defect",
+    "assertion drift is functional or numeric",
+    "Codex/Ollama patch confidence is below threshold",
+    "unresolved import graph prevents safe mapping"
+  ]
+}</pre></section></body></html>

@@ -1,0 +1,24 @@
+{
+  "ok": false,
+  "stage": "existing_framework_self_healing_blocked",
+  "applied": false,
+  "root_cause": {
+    "ok": false,
+    "stage": "existing_framework_rca_blocked",
+    "message": "No existing-framework failed inventory found. Execute the existing framework first.",
+    "failed_inventory": {
+      "ok": false,
+      "error": "No existing-framework failed inventory found. Execute the existing framework first.",
+      "path": "/mnt/data/human_popup_work/generated-playwright/reports/existing-framework/failed-tests.json",
+      "fallback_execution_inventory": {
+        "ok": false,
+        "error": "execution-report.json not found"
+      },
+      "fallback_self_heal_inventory": {
+        "ok": false,
+        "error": "self-healing-report.json not found"
+      }
+    }
+  },
+  "message": "No existing-framework failed inventory found. Execute the existing framework first."
+}

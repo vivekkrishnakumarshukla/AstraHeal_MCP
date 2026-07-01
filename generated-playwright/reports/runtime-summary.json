@@ -1,0 +1,72 @@
+{
+  "ok": true,
+  "current": {
+    "id": 45,
+    "ts": "2026-07-01T11:53:34.812550+00:00",
+    "epoch_ms": 1782906814812,
+    "stage": "existing_framework_mcp",
+    "status": "warning",
+    "progress": 100,
+    "feature": "",
+    "source_type": "",
+    "message": "Framework TypeScript build failed. Choose Fix with Codex to apply a focused build-fix patch, Continue MCP without build only for exploratory evidence, or Cancel and fix manually.",
+    "details": {
+      "stage": "mcp_preflight_build_failed"
+    }
+  },
+  "event_count": 45,
+  "by_stage": {
+    "distributed_execution": 13,
+    "host_runtime": 2,
+    "agentic_nodehub": 15,
+    "runner_agents": 4,
+    "ai_provider": 6,
+    "ai_heavy_lifting": 1,
+    "existing_framework_mcp": 4
+  },
+  "by_status": {
+    "ok": 32,
+    "running": 6,
+    "warning": 7
+  },
+  "recent_errors": [
+    {
+      "id": 43,
+      "ts": "2026-07-01T11:52:33.971046+00:00",
+      "epoch_ms": 1782906753971,
+      "stage": "existing_framework_mcp",
+      "status": "warning",
+      "progress": 100,
+      "feature": "",
+      "source_type": "",
+      "message": "MCP assist cannot start cleanly because npm run build failed with build error(s).",
+      "details": {
+        "stage": "mcp_preflight_build_failed"
+      }
+    }
+  ],
+  "slow_or_waiting_events": [
+    {
+      "id": 45,
+      "ts": "2026-07-01T11:53:34.812550+00:00",
+      "epoch_ms": 1782906814812,
+      "stage": "existing_framework_mcp",
+      "status": "warning",
+      "progress": 100,
+      "feature": "",
+      "source_type": "",
+      "message": "Framework TypeScript build failed. Choose Fix with Codex to apply a focused build-fix patch, Continue MCP without build only for exploratory evidence, or Cancel and fix manually.",
+      "details": {
+        "stage": "mcp_preflight_build_failed"
+      }
+    }
+  ],
+  "self_learning_suggestions": [
+    "Review the latest failed stage first; do not continue to Playwright generation/execution until the active source context is correct."
+  ],
+  "log_file": "/mnt/data/mcp_preflight_work/.qa-cache/runtime/runtime-events.jsonl",
+  "live_console_file": "/mnt/data/mcp_preflight_work/generated-playwright/reports/runtime-live-console.html",
+  "grafana_url": "http://localhost:3001",
+  "prometheus_targets_url": "http://localhost:9090/targets",
+  "local_metrics_url": "http://127.0.0.1:8080/metrics"
+}

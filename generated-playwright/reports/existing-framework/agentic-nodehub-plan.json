@@ -1,0 +1,78 @@
+{
+  "ok": true,
+  "stage": "agentic_nodehub_plan_created",
+  "generated_at": "2026-07-01T09:18:14",
+  "framework_path": "/mnt/data/fake_heavy_fw",
+  "total_tests": 1,
+  "worker_count": 1,
+  "execution_target_mode": "central_only",
+  "include_master_worker": true,
+  "master_worker_id": "__MASTER_VM__",
+  "browsers": [
+    "chromium"
+  ],
+  "immediate_rerun_attempts": 2,
+  "auto_apply_fixes": true,
+  "ai_provider": "codex",
+  "policy_mode": "approved_with_backup",
+  "worker_workspace_mode": "central_shared_workspace",
+  "central_shared_framework_path": "",
+  "centralize_reports_and_ai_memory": true,
+  "ai_heavy_lifting_mode": "central_brain_worker_evidence",
+  "worker_ai_role": "browser_mcp_evidence_only",
+  "codex_patch_location": "central_only",
+  "heavy_lifting_balance": {
+    "central_vm": [
+      "framework RAG",
+      "AUT/webscraping coordination",
+      "new script generation",
+      "reuse-law validation",
+      "RCA",
+      "self-healing",
+      "source patching with backup/rollback"
+    ],
+    "worker_vm": [
+      "browser execution",
+      "Playwright MCP/DOM evidence collection where AUT is reachable",
+      "artifact upload to central VM"
+    ],
+    "rule": "Workers execute and collect evidence; the central VM remains source-of-truth for code changes and AI memory unless explicitly overridden."
+  },
+  "source_of_truth": "central_vm_framework_and_ai_memory",
+  "worker_execution_note": "Workers execute browsers/tests from a central shared framework path or their configured workspace, but RCA/self-healing/reports are controlled from the Central VM source-of-truth framework.",
+  "worker_test_allocation_raw": "",
+  "available_workers": [
+    {
+      "agent_id": "__MASTER_VM__",
+      "agent_name": "Central-VM-Worker",
+      "status": "online",
+      "is_master_worker": true,
+      "hostname": "central-control-plane",
+      "host": "127.0.0.1",
+      "ip_address": "127.0.0.1",
+      "execution_location": "central_vm"
+    }
+  ],
+  "shards": [
+    {
+      "agent_id": "__MASTER_VM__",
+      "agent_name": "Central-VM-Worker",
+      "status": "online",
+      "is_master_worker": true,
+      "hostname": "central-control-plane",
+      "host": "127.0.0.1",
+      "ip_address": "127.0.0.1",
+      "execution_location": "central_vm",
+      "assigned_tests": [
+        "tests/sample.spec.ts"
+      ],
+      "requested_count": 1,
+      "test_count": 1,
+      "browser": "chromium",
+      "worker_id": "__MASTER_VM__",
+      "worker_name": "Central-VM-Worker",
+      "shard_id": "worker-01-Central-VM-Worker"
+    }
+  ],
+  "message": "Agentic node-hub plan created: 1 test(s) assigned across 1 worker(s). Execution target mode: central_only."
+}

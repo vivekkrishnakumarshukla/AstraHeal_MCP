@@ -1,0 +1,503 @@
+{
+  "ok": true,
+  "stage": "agentic_multi_agent_framework_understanding_completed",
+  "generated_at": "2026-06-30T05:58:56",
+  "framework_path": "/mnt/data/fake_framework_dist",
+  "agents": {
+    "architecture_agent": "folder/file role mapping and POM layer detection",
+    "code_semantics_agent": "classes/functions/test titles/page routes/import graph",
+    "locator_strategy_agent": "locator style, brittle selectors, anti-patterns",
+    "aut_flow_agent": "AUT routes, business keywords, auth/session/API hints",
+    "safe_patch_scope_agent": "spec dependency chains and allowed patch candidates",
+    "memory_agent": "writes reusable understanding into project memory"
+  },
+  "inventory_summary": {
+    "total_files_scanned": 13,
+    "spec_count": 7,
+    "sample_specs": [
+      "tests/ai-generated/login_new.spec.ts",
+      "tests/specs/login/ALL_login_1.specs.ts",
+      "tests/specs/login/ALL_login_2.specs.ts",
+      "tests/specs/login/ALL_login_3.specs.ts",
+      "tests/specs/login/ALL_login_4.specs.ts",
+      "tests/specs/login/ALL_login_5.specs.ts",
+      "tests/specs/login/ALL_login_6.specs.ts"
+    ]
+  },
+  "folder_role_map": [
+    {
+      "folder": ".",
+      "dominant_role": "code",
+      "file_count": 2,
+      "role_counts": {
+        "code": 2
+      },
+      "examples": [
+        "package.json",
+        "playwright.config.ts"
+      ]
+    },
+    {
+      "folder": ".aiqa-history",
+      "dominant_role": "code",
+      "file_count": 1,
+      "role_counts": {
+        "code": 1
+      },
+      "examples": [
+        ".aiqa-history/login_new-enterprise-generation-plan.json"
+      ]
+    },
+    {
+      "folder": ".qa-ai-generated",
+      "dominant_role": "code",
+      "file_count": 1,
+      "role_counts": {
+        "code": 1
+      },
+      "examples": [
+        ".qa-ai-generated/login_new-extension-plan.json"
+      ]
+    },
+    {
+      "folder": "pageObjects",
+      "dominant_role": "locator_object_layer",
+      "file_count": 1,
+      "role_counts": {
+        "locator_object_layer": 1
+      },
+      "examples": [
+        "pageObjects/HomePage.objects.ts"
+      ]
+    },
+    {
+      "folder": "pages",
+      "dominant_role": "page_method_layer",
+      "file_count": 1,
+      "role_counts": {
+        "page_method_layer": 1
+      },
+      "examples": [
+        "pages/HomePage.ts"
+      ]
+    },
+    {
+      "folder": "tests",
+      "dominant_role": "spec",
+      "file_count": 7,
+      "role_counts": {
+        "spec": 7
+      },
+      "examples": [
+        "tests/ai-generated/login_new.spec.ts",
+        "tests/specs/login/ALL_login_1.specs.ts",
+        "tests/specs/login/ALL_login_2.specs.ts",
+        "tests/specs/login/ALL_login_3.specs.ts",
+        "tests/specs/login/ALL_login_4.specs.ts",
+        "tests/specs/login/ALL_login_5.specs.ts",
+        "tests/specs/login/ALL_login_6.specs.ts"
+      ]
+    }
+  ],
+  "file_profiles_sample": [
+    {
+      "file": ".aiqa-history/login_new-enterprise-generation-plan.json",
+      "kind": "code",
+      "locator_counts": {
+        "getByRole": 0,
+        "getByTestId": 0,
+        "getByLabel": 0,
+        "getByText": 0,
+        "locator": 0,
+        "xpath": 0,
+        "css": 0
+      },
+      "anti_patterns": [],
+      "functions": [],
+      "classes": [
+        "methods"
+      ],
+      "test_titles": [],
+      "page_routes": [],
+      "size": 3715
+    },
+    {
+      "file": ".qa-ai-generated/login_new-extension-plan.json",
+      "kind": "code",
+      "locator_counts": {
+        "getByRole": 0,
+        "getByTestId": 0,
+        "getByLabel": 0,
+        "getByText": 0,
+        "locator": 0,
+        "xpath": 0,
+        "css": 0
+      },
+      "anti_patterns": [],
+      "functions": [],
+      "classes": [],
+      "test_titles": [],
+      "page_routes": [],
+      "size": 2310
+    },
+    {
+      "file": "package.json",
+      "kind": "code",
+      "locator_counts": {
+        "getByRole": 0,
+        "getByTestId": 0,
+        "getByLabel": 0,
+        "getByText": 0,
+        "locator": 0,
+        "xpath": 0,
+        "css": 0
+      },
+      "anti_patterns": [],
+      "functions": [],
+      "classes": [],
+      "test_titles": [],
+      "page_routes": [],
+      "size": 86
+    },
+    {
+      "file": "pageObjects/HomePage.objects.ts",
+      "kind": "locator_object_layer",
+      "locator_counts": {
+        "getByRole": 1,
+        "getByTestId": 0,
+        "getByLabel": 0,
+        "getByText": 1,
+        "locator": 0,
+        "xpath": 0,
+        "css": 0
+      },
+      "anti_patterns": [],
+      "functions": [
+        "constructor"
+      ],
+      "classes": [
+        "HomePageObjects"
+      ],
+      "test_titles": [],
+      "page_routes": [],
+      "size": 341
+    },
+    {
+      "file": "pages/HomePage.ts",
+      "kind": "page_method_layer",
+      "locator_counts": {
+        "getByRole": 0,
+        "getByTestId": 0,
+        "getByLabel": 0,
+        "getByText": 0,
+        "locator": 0,
+        "xpath": 0,
+        "css": 0
+      },
+      "anti_patterns": [],
+      "functions": [
+        "clickClickSignIn",
+        "constructor",
+        "fillEnterPassword",
+        "fillEnterUsername",
+        "performPerformJiraStoryTaskBug",
+        "performPerformOpenApp",
+        "performPerformPastedTestcaseSteps",
+        "verifyAsAUserILogin",
+        "verifyVerifyDashboard"
+      ],
+      "classes": [
+        "HomePage"
+      ],
+      "test_titles": [],
+      "page_routes": [],
+      "size": 1044
+    },
+    {
+      "file": "playwright.config.ts",
+      "kind": "code",
+      "locator_counts": {
+        "getByRole": 0,
+        "getByTestId": 0,
+        "getByLabel": 0,
+        "getByText": 0,
+        "locator": 0,
+        "xpath": 0,
+        "css": 0
+      },
+      "anti_patterns": [],
+      "functions": [],
+      "classes": [],
+      "test_titles": [],
+      "page_routes": [],
+      "size": 81
+    },
+    {
+      "file": "tests/ai-generated/login_new.spec.ts",
+      "kind": "spec",
+      "locator_counts": {
+        "getByRole": 0,
+        "getByTestId": 0,
+        "getByLabel": 0,
+        "getByText": 0,
+        "locator": 0,
+        "xpath": 0,
+        "css": 0
+      },
+      "anti_patterns": [],
+      "functions": [
+        "describe",
+        "test"
+      ],
+      "classes": [],
+      "test_titles": [
+        "login_new generated from functional testcases",
+        "login_new flow"
+      ],
+      "page_routes": [],
+      "size": 600
+    },
+    {
+      "file": "tests/specs/login/ALL_login_1.specs.ts",
+      "kind": "spec",
+      "locator_counts": {
+        "getByRole": 0,
+        "getByTestId": 0,
+        "getByLabel": 0,
+        "getByText": 0,
+        "locator": 0,
+        "xpath": 0,
+        "css": 0
+      },
+      "anti_patterns": [],
+      "functions": [
+        "test"
+      ],
+      "classes": [],
+      "test_titles": [
+        "x"
+      ],
+      "page_routes": [],
+      "size": 63
+    },
+    {
+      "file": "tests/specs/login/ALL_login_2.specs.ts",
+      "kind": "spec",
+      "locator_counts": {
+        "getByRole": 0,
+        "getByTestId": 0,
+        "getByLabel": 0,
+        "getByText": 0,
+        "locator": 0,
+        "xpath": 0,
+        "css": 0
+      },
+      "anti_patterns": [],
+      "functions": [
+        "test"
+      ],
+      "classes": [],
+      "test_titles": [
+        "x"
+      ],
+      "page_routes": [],
+      "size": 63
+    },
+    {
+      "file": "tests/specs/login/ALL_login_3.specs.ts",
+      "kind": "spec",
+      "locator_counts": {
+        "getByRole": 0,
+        "getByTestId": 0,
+        "getByLabel": 0,
+        "getByText": 0,
+        "locator": 0,
+        "xpath": 0,
+        "css": 0
+      },
+      "anti_patterns": [],
+      "functions": [
+        "test"
+      ],
+      "classes": [],
+      "test_titles": [
+        "x"
+      ],
+      "page_routes": [],
+      "size": 63
+    },
+    {
+      "file": "tests/specs/login/ALL_login_4.specs.ts",
+      "kind": "spec",
+      "locator_counts": {
+        "getByRole": 0,
+        "getByTestId": 0,
+        "getByLabel": 0,
+        "getByText": 0,
+        "locator": 0,
+        "xpath": 0,
+        "css": 0
+      },
+      "anti_patterns": [],
+      "functions": [
+        "test"
+      ],
+      "classes": [],
+      "test_titles": [
+        "x"
+      ],
+      "page_routes": [],
+      "size": 63
+    },
+    {
+      "file": "tests/specs/login/ALL_login_5.specs.ts",
+      "kind": "spec",
+      "locator_counts": {
+        "getByRole": 0,
+        "getByTestId": 0,
+        "getByLabel": 0,
+        "getByText": 0,
+        "locator": 0,
+        "xpath": 0,
+        "css": 0
+      },
+      "anti_patterns": [],
+      "functions": [
+        "test"
+      ],
+      "classes": [],
+      "test_titles": [
+        "x"
+      ],
+      "page_routes": [],
+      "size": 63
+    },
+    {
+      "file": "tests/specs/login/ALL_login_6.specs.ts",
+      "kind": "spec",
+      "locator_counts": {
+        "getByRole": 0,
+        "getByTestId": 0,
+        "getByLabel": 0,
+        "getByText": 0,
+        "locator": 0,
+        "xpath": 0,
+        "css": 0
+      },
+      "anti_patterns": [],
+      "functions": [
+        "test"
+      ],
+      "classes": [],
+      "test_titles": [
+        "x"
+      ],
+      "page_routes": [],
+      "size": 63
+    }
+  ],
+  "dependency_graph": {
+    "direct_import_graph": {
+      "tests/ai-generated/login_new.spec.ts": [
+        "pages/HomePage.ts"
+      ],
+      "tests/specs/login/ALL_login_1.specs.ts": [],
+      "tests/specs/login/ALL_login_2.specs.ts": [],
+      "tests/specs/login/ALL_login_3.specs.ts": [],
+      "tests/specs/login/ALL_login_4.specs.ts": [],
+      "tests/specs/login/ALL_login_5.specs.ts": [],
+      "tests/specs/login/ALL_login_6.specs.ts": []
+    },
+    "reverse_import_sample": {
+      "pages/HomePage.ts": [
+        "tests/ai-generated/login_new.spec.ts"
+      ]
+    },
+    "unresolved_imports": {
+      "pages/HomePage.ts": [
+        "../pageObjects/HomePage.objects"
+      ]
+    },
+    "spec_dependency_chains": {
+      "tests/ai-generated/login_new.spec.ts": [
+        "pages/HomePage.ts"
+      ],
+      "tests/specs/login/ALL_login_1.specs.ts": [],
+      "tests/specs/login/ALL_login_2.specs.ts": [],
+      "tests/specs/login/ALL_login_3.specs.ts": [],
+      "tests/specs/login/ALL_login_4.specs.ts": [],
+      "tests/specs/login/ALL_login_5.specs.ts": [],
+      "tests/specs/login/ALL_login_6.specs.ts": []
+    },
+    "tsconfig_paths": {}
+  },
+  "locator_strategy": {
+    "overall_counts": {
+      "getByRole": 1,
+      "getByTestId": 0,
+      "getByLabel": 0,
+      "getByText": 1,
+      "locator": 0,
+      "xpath": 0,
+      "css": 0
+    },
+    "stable_locator_ratio": 0.5,
+    "brittle_locator_ratio": 0.0,
+    "file_level_locator_map": [
+      {
+        "file": "pageObjects/HomePage.objects.ts",
+        "kind": "locator_object_layer",
+        "locator_counts": {
+          "getByRole": 1,
+          "getByTestId": 0,
+          "getByLabel": 0,
+          "getByText": 1,
+          "locator": 0,
+          "xpath": 0,
+          "css": 0
+        },
+        "anti_patterns": []
+      }
+    ],
+    "anti_pattern_files": [],
+    "recommendations": [
+      "Locator strategy looks acceptable from static scan. Runtime MCP evidence should still validate actual DOM/actionability on failures."
+    ]
+  },
+  "aut_understanding": {
+    "base_url_from_gui": "",
+    "routes_seen_in_tests": [],
+    "external_urls_seen": [],
+    "business_domain_keyword_hints": {
+      "login": 5,
+      "dashboard": 5,
+      "policy": 2,
+      "search": 1
+    },
+    "auth_session_hints": {},
+    "api_backend_hints": {},
+    "note": "This is static AUT understanding from tests/config/docs. MCP/headed execution adds runtime page/accessibility evidence after failures."
+  },
+  "failed_scope_dependency_chains": {},
+  "architecture_recommendations": [
+    "Some imports could not be resolved. Configure tsconfig alias mapping or confirm framework root to improve safe patch scope.",
+    "Before any automatic fix, resolve failed spec dependency chain and patch only the related spec/page/pageObject/helper/testData files."
+  ],
+  "rca_self_healing_policy": {
+    "explain_failed_tests": "Use execution logs, failed inventory, dependency chain, RAG chunks, MCP evidence and framework memory to classify root cause.",
+    "check_failed_element_with_mcp": "Use runtime accessibility/DOM/actionability evidence for the failed locator/action; does not modify files.",
+    "safe_fix_order": [
+      "pageObjects/locator modules",
+      "page methods/BasePage/helpers",
+      "fixtures/testData if evidence proves data issue",
+      "spec file only when no reusable layer exists"
+    ],
+    "human_intervention_required_when": [
+      "safe patch scope is empty",
+      "failure is environment/auth/network/product defect",
+      "assertion drift is functional or numeric",
+      "Codex/Ollama patch confidence is below threshold",
+      "unresolved import graph prevents safe mapping"
+    ]
+  }
+}
